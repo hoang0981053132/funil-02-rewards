@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { CheckCircle2, DollarSign, Home, ShieldCheck, TrendingUp, Users, Wrench } from "lucide-react";
 import type { ReactNode } from "react";
 
-const CHECKOUT_URL = "https://checkout.vendepay.com/a840e80d-25b8-4cd4-a9a1-c0d246e846a0";
+const CHECKOUT_URL = "https://checkout.vendepay.com/8948182f-6884-49e5-be97-9fcf507be03d";
 
 const problems = [
   "You want extra income but do not know what skill to start with",

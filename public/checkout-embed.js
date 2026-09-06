@@ -4,7 +4,7 @@
   if (window.__checkoutEmbedVersion === 14) return;
   window.__checkoutEmbedVersion = 14;
 
-  var CHECKOUT_URL = "https://checkout.vendepay.com/a840e80d-25b8-4cd4-a9a1-c0d246e846a0";
+  var CHECKOUT_URL = "https://checkout.vendepay.com/8948182f-6884-49e5-be97-9fcf507be03d";
 
   function onEmbedRoute() {
     return window.location.pathname === "/confirmar-saque" ||
