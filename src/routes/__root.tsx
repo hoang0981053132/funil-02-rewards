@@ -272,10 +272,6 @@ function RootShell({ children }: { children: ReactNode }) {
           src="https://caveapi.com/c/6/track.js"
           data-site="22dd8b4eef36630f19e5132bc894def51b2fb75272a62dbc"
         />
-        <script
-          src="https://cdn.xtracky.com/scripts/utm-handler.js"
-          data-token="fc451683-a191-4879-8ac3-73710e448869"
-        />
         <script src="/param-forwarder.js" />
         <script src="/checkout-embed.js?v=14" />
         <script dangerouslySetInnerHTML={{ __html: mobileGuardScript }} />
